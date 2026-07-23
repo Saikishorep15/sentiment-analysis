@@ -4,7 +4,6 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.naive_bayes import MultinomialNB
 import pickle
 
-
 # Load dataset (Sentiment140)
 df = pd.read_csv(
     "training.1600000.processed.noemoticon.csv",
